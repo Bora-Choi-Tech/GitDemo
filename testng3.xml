@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="TestNGTutorial">
+
+  <test thread-count="5" name="Bora Regression">
+    <packages>
+    <package name = "test"/>
+    </packages>
+    <groups>
+    <run>
+    <include name = "Smoke"/>
+    </run>
+    </groups>
+  </test> <!-- Test -->
+
+</suite> <!-- Suite -->

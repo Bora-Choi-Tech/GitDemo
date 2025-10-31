@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="TestNGTutorial">
+
+  <test thread-count="5" name="Bora Test">
+    <packages>
+    <package name = "test"/>
+    </packages>
+  </test> <!-- Test -->
+
+</suite> <!-- Suite -->

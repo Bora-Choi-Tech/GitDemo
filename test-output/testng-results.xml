@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="14" passed="14" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-29T12:29:53 EDT" name="TestNGTutorial" finished-at="2025-10-29T12:29:53 EDT" duration-ms="334">
+    <groups>
+      <group name="Smoke">
+        <method signature="TestNG1.Test1_1(java.lang.String,java.lang.String)[pri:0, instance:test.TestNG1@55182842]" name="Test1_1" class="test.TestNG1"/>
+        <method signature="TestNG2.Test2_1()[pri:0, instance:test.TestNG2@14cd1699]" name="Test2_1" class="test.TestNG2"/>
+        <method signature="TestNG3.Weblogin_CarLoan(java.lang.String)[pri:0, instance:test.TestNG3@79079097]" name="Weblogin_CarLoan" class="test.TestNG3"/>
+      </group> <!-- Smoke -->
+    </groups>
+    <test started-at="2025-10-29T12:29:53 EDT" name="Bora Test" finished-at="2025-10-29T12:29:53 EDT" duration-ms="258">
+      <class name="test.TestNG2">
+        <test-method is-config="true" signature="prerequiste()[pri:0, instance:test.TestNG2@14cd1699]" started-at="2025-10-29T12:29:53 EDT" name="prerequiste" finished-at="2025-10-29T12:29:53 EDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prerequiste -->
+        <test-method signature="Test2_1()[pri:0, instance:test.TestNG2@14cd1699]" started-at="2025-10-29T12:29:53 EDT" name="Test2_1" finished-at="2025-10-29T12:29:53 EDT" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test2_1 -->
+        <test-method signature="Test2_2()[pri:0, instance:test.TestNG2@14cd1699]" started-at="2025-10-29T12:29:53 EDT" name="Test2_2" finished-at="2025-10-29T12:29:53 EDT" duration-ms="14" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test2_2 -->
+      </class> <!-- test.TestNG2 -->
+      <class name="test.TestNG1">
+        <test-method is-config="true" signature="prerequiste()[pri:0, instance:test.TestNG1@55182842]" started-at="2025-10-29T12:29:53 EDT" name="prerequiste" finished-at="2025-10-29T12:29:53 EDT" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prerequiste -->
+        <test-method is-config="true" signature="bfclass()[pri:0, instance:test.TestNG1@55182842]" started-at="2025-10-29T12:29:53 EDT" name="bfclass" finished-at="2025-10-29T12:29:53 EDT" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfclass -->
+        <test-method is-config="true" signature="bfmethod()[pri:0, instance:test.TestNG1@55182842]" started-at="2025-10-29T12:29:53 EDT" name="bfmethod" finished-at="2025-10-29T12:29:53 EDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfmethod -->
+        <test-method signature="Test1_1(java.lang.String,java.lang.String)[pri:0, instance:test.TestNG1@55182842]" started-at="2025-10-29T12:29:53 EDT" name="Test1_1" finished-at="2025-10-29T12:29:53 EDT" duration-ms="22" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Bora Test.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[123456]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test1_1 -->
+        <test-method is-config="true" signature="atmethod()[pri:0, instance:test.TestNG1@55182842]" started-at="2025-10-29T12:29:53 EDT" name="atmethod" finished-at="2025-10-29T12:29:53 EDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- atmethod -->
+        <test-method is-config="true" signature="bfmethod()[pri:0, instance:test.TestNG1@55182842]" started-at="2025-10-29T12:29:53 EDT" name="bfmethod" finished-at="2025-10-29T12:29:53 EDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfmethod -->
+        <test-method signature="Test1_2()[pri:0, instance:test.TestNG1@55182842]" started-at="2025-10-29T12:29:53 EDT" name="Test1_2" finished-at="2025-10-29T12:29:53 EDT" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test1_2 -->
+        <test-method is-config="true" signature="atmethod()[pri:0, instance:test.TestNG1@55182842]" started-at="2025-10-29T12:29:53 EDT" name="atmethod" finished-at="2025-10-29T12:29:53 EDT" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- atmethod -->
+        <test-method is-config="true" signature="atclass()[pri:0, instance:test.TestNG1@55182842]" started-at="2025-10-29T12:29:53 EDT" name="atclass" finished-at="2025-10-29T12:29:53 EDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- atclass -->
+        <test-method is-config="true" signature="aftercheck()[pri:0, instance:test.TestNG1@55182842]" started-at="2025-10-29T12:29:53 EDT" name="aftercheck" finished-at="2025-10-29T12:29:53 EDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftercheck -->
+      </class> <!-- test.TestNG1 -->
+    </test> <!-- Bora Test -->
+    <test started-at="2025-10-29T12:29:53 EDT" name="Car Loan" finished-at="2025-10-29T12:29:53 EDT" duration-ms="334">
+      <class name="test.TestNG3">
+        <test-method is-config="true" signature="prerequiste()[pri:0, instance:test.TestNG3@79079097]" started-at="2025-10-29T12:29:53 EDT" name="prerequiste" finished-at="2025-10-29T12:29:53 EDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prerequiste -->
+        <test-method signature="APILoginAPI_CarLoans()[pri:0, instance:test.TestNG3@79079097]" started-at="2025-10-29T12:29:53 EDT" name="APILoginAPI_CarLoans" finished-at="2025-10-29T12:29:53 EDT" duration-ms="31" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- APILoginAPI_CarLoans -->
+        <test-method signature="Weblogin_CarLoan(java.lang.String)[pri:0, instance:test.TestNG3@79079097]" started-at="2025-10-29T12:29:53 EDT" name="Weblogin_CarLoan" finished-at="2025-10-29T12:29:53 EDT" duration-ms="22" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Card Loan.com]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Weblogin_CarLoan -->
+        <test-method signature="APILoginAPI_CarLoan()[pri:0, instance:test.TestNG3@79079097]" started-at="2025-10-29T12:29:53 EDT" name="APILoginAPI_CarLoan" finished-at="2025-10-29T12:29:53 EDT" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- APILoginAPI_CarLoan -->
+        <test-method signature="MobileLogout_CarLoan(java.lang.String,java.lang.String)[pri:0, instance:test.TestNG3@79079097]" started-at="2025-10-29T12:29:53 EDT" name="MobileLogout_CarLoan" data-provider="getData" finished-at="2025-10-29T12:29:53 EDT" duration-ms="9" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[first user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[first password]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- MobileLogout_CarLoan -->
+        <test-method signature="MobileLogout_CarLoan(java.lang.String,java.lang.String)[pri:0, instance:test.TestNG3@79079097]" started-at="2025-10-29T12:29:53 EDT" name="MobileLogout_CarLoan" data-provider="getData" finished-at="2025-10-29T12:29:53 EDT" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[second user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[second password]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- MobileLogout_CarLoan -->
+        <test-method signature="MobileLogout_CarLoan(java.lang.String,java.lang.String)[pri:0, instance:test.TestNG3@79079097]" started-at="2025-10-29T12:29:53 EDT" name="MobileLogout_CarLoan" data-provider="getData" finished-at="2025-10-29T12:29:53 EDT" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[third user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[third password]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- MobileLogout_CarLoan -->
+        <test-method signature="MobileLogin_CarLoan()[pri:0, instance:test.TestNG3@79079097]" started-at="2025-10-29T12:29:53 EDT" name="MobileLogin_CarLoan" finished-at="2025-10-29T12:29:53 EDT" depends-on-methods="test.TestNG3.APILoginAPI_CarLoans, test.TestNG3.Weblogin_CarLoan" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- MobileLogin_CarLoan -->
+        <test-method is-config="true" signature="aftercheck()[pri:0, instance:test.TestNG3@79079097]" started-at="2025-10-29T12:29:53 EDT" name="aftercheck" finished-at="2025-10-29T12:29:53 EDT" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftercheck -->
+      </class> <!-- test.TestNG3 -->
+    </test> <!-- Car Loan -->
+    <test started-at="2025-10-29T12:29:53 EDT" name="Home Loan" finished-at="2025-10-29T12:29:53 EDT" duration-ms="268">
+      <class name="test.TestNG4">
+        <test-method is-config="true" signature="prerequiste()[pri:0, instance:test.TestNG4@24269709]" started-at="2025-10-29T12:29:53 EDT" name="prerequiste" finished-at="2025-10-29T12:29:53 EDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- prerequiste -->
+        <test-method signature="LoginAPI_HomeLoan()[pri:0, instance:test.TestNG4@24269709]" started-at="2025-10-29T12:29:53 EDT" name="LoginAPI_HomeLoan" finished-at="2025-10-29T12:29:53 EDT" duration-ms="24" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginAPI_HomeLoan -->
+        <test-method signature="MobileLogin_HomeLoan()[pri:0, instance:test.TestNG4@24269709]" started-at="2025-10-29T12:29:53 EDT" name="MobileLogin_HomeLoan" finished-at="2025-10-29T12:29:53 EDT" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- MobileLogin_HomeLoan -->
+        <test-method signature="Weblogin_HomeLoan()[pri:0, instance:test.TestNG4@24269709]" started-at="2025-10-29T12:29:53 EDT" name="Weblogin_HomeLoan" finished-at="2025-10-29T12:29:53 EDT" duration-ms="70" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Weblogin_HomeLoan -->
+      </class> <!-- test.TestNG4 -->
+      <class name="test.TestNG3">
+        <test-method is-config="true" signature="bfsuite()[pri:0, instance:test.TestNG3@79079097]" started-at="2025-10-29T12:29:53 EDT" name="bfsuite" finished-at="2025-10-29T12:29:53 EDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfsuite -->
+        <test-method is-config="true" signature="atsuite()[pri:0, instance:test.TestNG3@79079097]" started-at="2025-10-29T12:29:53 EDT" name="atsuite" finished-at="2025-10-29T12:29:53 EDT" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- atsuite -->
+      </class> <!-- test.TestNG3 -->
+      <class name="test.TestNG1">
+        <test-method is-config="true" signature="bfsuite()[pri:0, instance:test.TestNG1@55182842]" started-at="2025-10-29T12:29:53 EDT" name="bfsuite" finished-at="2025-10-29T12:29:53 EDT" duration-ms="46" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfsuite -->
+      </class> <!-- test.TestNG1 -->
+    </test> <!-- Home Loan -->
+  </suite> <!-- TestNGTutorial -->
+</testng-results>

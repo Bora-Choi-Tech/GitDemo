@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="TestNGTutorial" parallel = "tests" thread-count="3">
+	<listeners>
+	<listener class-name = "test.Listeners"/>
+	</listeners>
+	<parameter name ="URL" value = "academy.com" />
+	
+<test name="Bora Test" thread-count ="2">
+<parameter name ="URL" value = "Bora Test.com" />
+<parameter name ="APIKey/username" value = "123456" />
+  <classes>
+    <class name="test.TestNG1"/>
+    <class name="test.TestNG2"/>
+  </classes>
+</test> <!-- Test -->
+
+  <test name="Car Loan">
+  <parameter name ="URL" value = "Card Loan.com" />
+    <classes>
+      <class name="test.TestNG3">
+      </class>
+    </classes>
+  </test> <!-- Test -->
+
+  <test name="Home Loan">
+    <classes>
+      <class name="test.TestNG4"/>
+    </classes>
+  </test> <!-- Test -->
+
+</suite> <!-- Suite -->
